@@ -1,1 +1,1 @@
-TODO
+Please check out the github-pages site here: https://col-e.github.io/Recaf/index.html
