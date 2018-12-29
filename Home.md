@@ -1,5 +1,4 @@
-Please check out the github-pages site here: https://col-e.github.io/Recaf/index.html
-
+Please check out the github-pages site here: https://col-e.github.io/Recaf/
 Also some stats via _Shields.io_:
 
 * Total downloads: ![downloads](https://img.shields.io/github/downloads/Col-E/Recaf/total.svg)
