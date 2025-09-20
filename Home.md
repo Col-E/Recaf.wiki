@@ -1,4 +1,4 @@
-Looking for help or usage information? Docs are here: https://www.coley.software/Recaf-documentation/
+Looking for help or usage information? Docs are here: https://recaf.coley.software/home.html
 
 Also some stats via _Shields.io_:
 
